@@ -1,0 +1,13 @@
+# OS·편집기
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# 비밀 정보 (절대 올리지 않기)
+.env
+.env.*
+*.key
+
+# Vercel 로컬 설정
+.vercel/

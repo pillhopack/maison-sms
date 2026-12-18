@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAISON SMS · 인증</title>
+  <meta name="description" content="Verified introductions for Koreans in America (practice demo)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+KR:wght@300;400&family=Noto+Serif+KR:wght@400&family=Noto+Sans+SC:wght@300;400&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="verify" data-title="title.verify">
+
+  <div class="topbar">
+    <div class="container">
+      <span class="topbar-note">Est. 2026</span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header header-center">
+    <div class="container">
+      <a class="logo" href="index.html">Maison SMS<small>Verified Introductions</small></a>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main">
+    <a href="index.html" aria-current="page">Verify</a>
+    <a href="profile.html#curation">Curation</a>
+    <a href="profile.html#plans">Membership</a>
+  </nav>
+  <div class="ribbon" aria-hidden="true"></div>
+
+  <main class="container home">
+   <div class="hero-layout">
+
+    <section class="hero">
+      <!-- 메인 일러스트: 아치형 문 + 두 원이 만나는 애니메이션 -->
+      <svg class="hero-art" viewBox="0 0 320 260" role="img" aria-label="Two circles meeting beneath an arch">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#E8692B" stop-opacity=".30"/>
+            <stop offset="1" stop-color="#E8692B" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <circle class="glow" cx="160" cy="158" r="112" fill="url(#glow)"/>
+
+        <!-- 아치 -->
+        <path class="draw" pathLength="1" d="M72 236 V124 A88 88 0 0 1 248 124 V236" fill="none" stroke="#3A2A1F" stroke-width="1"/>
+        <path class="draw d2" pathLength="1" d="M86 236 V126 A74 74 0 0 1 234 126 V236" fill="none" stroke="#E8692B" stroke-width=".75"/>
+
+        <!-- 바닥 리본선 -->
+        <path class="draw d1" pathLength="1" d="M28 236 H292" fill="none" stroke="#3A2A1F" stroke-width="1"/>
+        <path class="draw d3" pathLength="1" d="M48 243 H272" fill="none" stroke="#E8692B" stroke-width=".6"/>
+
+        <!-- 식물 줄기 (좌) -->
+        <g fill="none" stroke="#7A6A5C" stroke-width=".8">
+          <path class="draw d3" pathLength="1" d="M50 236 C48 206 40 186 46 152"/>
+          <path class="draw d4" pathLength="1" d="M47 204 C35 200 30 190 32 180 C42 184 47 194 47 204"/>
+          <path class="draw d4" pathLength="1" d="M45 176 C56 172 60 162 58 152 C48 156 44 166 45 176"/>
+        </g>
+        <!-- 식물 줄기 (우, 좌우 반전) -->
+        <g fill="none" stroke="#7A6A5C" stroke-width=".8" transform="translate(320 0) scale(-1 1)">
+          <path class="draw d3" pathLength="1" d="M50 236 C48 206 40 186 46 152"/>
+          <path class="draw d4" pathLength="1" d="M47 204 C35 200 30 190 32 180 C42 184 47 194 47 204"/>
+          <path class="draw d4" pathLength="1" d="M45 176 C56 172 60 162 58 152 C48 156 44 166 45 176"/>
+        </g>
+
+        <!-- 모노그램 -->
+        <text class="mono" x="160" y="100" text-anchor="middle">M · S</text>
+
+        <!-- 두 사람을 뜻하는 두 원 -->
+        <g class="c-left">
+          <circle cx="141" cy="174" r="36" fill="rgba(255,252,246,.55)" stroke="#3A2A1F" stroke-width="1"/>
+        </g>
+        <g class="c-right">
+          <circle cx="179" cy="174" r="36" fill="rgba(255,252,246,.35)" stroke="#E8692B" stroke-width="1"/>
+        </g>
+
+        <!-- 반짝임 -->
+        <g transform="translate(160 174)"><path class="spark s0" d="M0 -7 L1.3 -1.3 L7 0 L1.3 1.3 L0 7 L-1.3 1.3 L-7 0 L-1.3 -1.3 Z" fill="#E8692B"/></g>
+        <g transform="translate(112 112)"><path class="spark s1" d="M0 -5 L1 -1 L5 0 L1 1 L0 5 L-1 1 L-5 0 L-1 -1 Z" fill="#E8692B"/></g>
+        <g transform="translate(212 104)"><path class="spark s2" d="M0 -4 L.8 -.8 L4 0 L.8 .8 L0 4 L-.8 .8 L-4 0 L-.8 -.8 Z" fill="#E8692B"/></g>
+        <g transform="translate(226 200)"><path class="spark s3" d="M0 -4 L.8 -.8 L4 0 L.8 .8 L0 4 L-.8 .8 L-4 0 L-.8 -.8 Z" fill="#E8692B"/></g>
+      </svg>
+
+      <p class="eyebrow reveal r1">For Koreans in America</p>
+      <h1 class="reveal r2" data-i18n-html="hero.title"></h1>
+      <p class="lead reveal r3" data-i18n-html="hero.lead"></p>
+      <ul class="trust reveal r4">
+        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span data-i18n="trust.1"></span></li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span data-i18n="trust.2"></span></li>
+        <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg><span data-i18n="trust.3"></span></li>
+      </ul>
+    </section>
+
+    <div class="verify-col">
+    <ol class="steps reveal r4" aria-label="Steps">
+      <li data-num="I" data-step="1" class="is-active" data-i18n="step.1"></li>
+      <li data-num="II" data-step="2" data-i18n="step.2"></li>
+      <li data-num="III" data-step="3" data-i18n="step.3"></li>
+    </ol>
+    <p class="preview-hint" id="preview-hint" data-i18n="preview.steps" hidden></p>
+
+    <!-- 1단계: 이메일 입력 -->
+    <section class="panel reveal r5" id="step1">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" type="button" aria-selected="true" data-type="school">
+          <span class="en">Academic</span><span data-i18n="tab.school"></span>
+        </button>
+        <button class="tab" role="tab" type="button" aria-selected="false" data-type="company">
+          <span class="en">Professional</span><span data-i18n="tab.company"></span>
+        </button>
+      </div>
+
+      <form id="email-form" novalidate>
+        <div class="field">
+          <label for="email" id="email-label"></label>
+          <input id="email" type="email" inputmode="email" autocomplete="off" placeholder="name@university.edu">
+          <p class="hint" id="email-hint"></p>
+          <p class="error" id="email-error" role="alert"></p>
+        </div>
+        <button class="btn btn-block" type="submit">Send Code <span class="ko" data-i18n="btn.send"></span></button>
+      </form>
+    </section>
+
+    <!-- 2단계: 코드 확인 -->
+    <section class="panel" id="step2" hidden>
+      <p class="notice" id="sent-notice"></p>
+      <form id="code-form" novalidate>
+        <div class="field">
+          <label for="code" data-i18n="label.code"></label>
+          <input id="code" class="code-input" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="000000">
+          <p class="error" id="code-error" role="alert"></p>
+        </div>
+        <button class="btn btn-block" type="submit">Verify <span class="ko" data-i18n="btn.verify"></span></button>
+      </form>
+      <div class="panel-foot">
+        <button class="text-link" type="button" id="back-to-email" data-i18n="link.back"></button>
+      </div>
+    </section>
+
+    <!-- 3단계: 인증 완료 -->
+    <section class="panel done" id="step3" hidden>
+      <span class="badge badge-lg">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>
+        Verified <span class="ko" data-i18n="badge.verified"></span>
+      </span>
+      <h2 data-i18n="done.title"></h2>
+      <p id="verified-text"></p>
+      <a class="btn btn-block" href="profile.html">View Curation <span class="ko" data-i18n="btn.view"></span></a>
+      <div class="panel-foot">
+        <button class="text-link" type="button" id="reset" data-i18n="link.reset"></button>
+      </div>
+    </section>
+    </div>
+
+   </div>
+  </main>
+
+  <!-- 브랜드 문장 -->
+  <section class="quote-band" data-reveal>
+    <div class="container">
+      <p class="eyebrow">Our Belief</p>
+      <blockquote data-i18n-html="quote.text"></blockquote>
+      <p class="quote-by">— Maison SMS</p>
+    </div>
+  </section>
+
+  <!-- 도시 띠 (천천히 흐름) -->
+  <div class="cities" aria-label="Across America">
+    <div class="cities-track">
+      <span>San Francisco Bay Area</span><span>Los Angeles</span><span>New York</span><span>Seattle</span><span>Boston</span><span>Austin</span><span>Chicago</span><span>Washington, D.C.</span>
+      <span aria-hidden="true">San Francisco Bay Area</span><span aria-hidden="true">Los Angeles</span><span aria-hidden="true">New York</span><span aria-hidden="true">Seattle</span><span aria-hidden="true">Boston</span><span aria-hidden="true">Austin</span><span aria-hidden="true">Chicago</span><span aria-hidden="true">Washington, D.C.</span>
+    </div>
+  </div>
+
+  <!-- 세 가지 약속 -->
+  <section class="promise" aria-labelledby="promise-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Our Promise</p>
+        <h2 id="promise-title" data-i18n="promise.title"></h2>
+      </div>
+      <div class="promise-grid">
+        <article class="promise-item" data-reveal>
+          <span class="no">No. 01</span>
+          <span class="feature-en">Verified</span>
+          <h3 data-i18n="p1.t"></h3>
+          <p data-i18n="p1.d"></p>
+        </article>
+        <article class="promise-item" data-reveal>
+          <span class="no">No. 02</span>
+          <span class="feature-en">Private</span>
+          <h3 data-i18n="p2.t"></h3>
+          <p data-i18n="p2.d"></p>
+        </article>
+        <article class="promise-item" data-reveal>
+          <span class="no">No. 03</span>
+          <span class="feature-en">Safe</span>
+          <h3 data-i18n="p3.t"></h3>
+          <p data-i18n="p3.d"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 서비스 기능 소개: 다음 기능으로 바로 이동 -->
+  <section class="discover" aria-labelledby="disc-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Discover</p>
+        <h2 id="disc-title" data-i18n="disc.title"></h2>
+      </div>
+      <div class="features">
+        <a class="feature" href="#step1" id="feature-verify">
+          <span class="feature-num">I</span>
+          <span class="feature-en">Verification</span>
+          <h3 data-i18n="f1.title"></h3>
+          <p data-i18n="f1.desc"></p>
+          <span class="feature-link" data-i18n="f.link"></span>
+        </a>
+        <a class="feature" href="profile.html#curation">
+          <span class="feature-num">II</span>
+          <span class="feature-en">AI Curation</span>
+          <h3 data-i18n="f2.title"></h3>
+          <p data-i18n="f2.desc"></p>
+          <span class="feature-link" data-i18n="f.link"></span>
+        </a>
+        <a class="feature" href="profile.html#filters">
+          <span class="feature-num">III</span>
+          <span class="feature-en">Location</span>
+          <h3 data-i18n="f3.title"></h3>
+          <p data-i18n="f3.desc"></p>
+          <span class="feature-link" data-i18n="f.link"></span>
+        </a>
+        <a class="feature" href="profile.html#plans">
+          <span class="feature-num">IV</span>
+          <span class="feature-en">Membership</span>
+          <h3 data-i18n="f4.title"></h3>
+          <p data-i18n="f4.desc"></p>
+          <span class="feature-link" data-i18n="f.link"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 자주 묻는 질문 -->
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title" data-i18n="faq.title"></h2>
+      </div>
+      <div class="faq-list" data-reveal>
+        <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+        <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+        <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+        <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer rich">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="logo">Maison SMS</span>
+          <p class="footer-tag" data-i18n="footer.tag"></p>
+        </div>
+        <nav aria-label="Service">
+          <p class="eyebrow">Service</p>
+          <a href="index.html">Verify</a>
+          <a href="profile.html#curation">Curation</a>
+          <a href="profile.html#plans">Membership</a>
+        </nav>
+        <div>
+          <p class="eyebrow">Language</p>
+          <p class="footer-langs">한국어 · English · 中文</p>
+        </div>
+      </div>
+      <p class="footer-fine" data-i18n="footer.verify"></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
